@@ -15,6 +15,6 @@ desalination system.
 Calculated filter attenuation: 63x at 1 kHz and 630x at 10 kHz.
 
 ## Next Steps: 
-Firmware: Read the ADS1256 over SPI and add digital filtering through Arduino Uno R3
-Hardware measurements and Testing: Build the circuit and measure noise before and after filtering
-PCB: Design a board once the prototype is tested
+*Firmware: Read the ADS1256 over SPI and add digital filtering through Arduino Uno R3
+*Hardware measurements and Testing: Build the circuit and measure noise before and after filtering
+*PCB: Design a board once the prototype is tested
