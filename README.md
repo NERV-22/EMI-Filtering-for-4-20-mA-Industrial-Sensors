@@ -9,12 +9,12 @@ desalination system.
 120 Ω shunt resistor -> 10k Ω 1 μF RC low-pass filter (15.9 Hz) -> ADS 1256 24-bit ADC -> Arduino Uno Rev3
 
 ## Decisions
-Why 120 Ω was picked for the ADC input buffer limit. With the ADS1256 input buffer enabled, analog input must stay between 0 V and AVDD - 2 V (3 V at AVDD = 5 V) At 20mA full scale, 20 mA x 120 Ω = 2.4 V, leaving 0.6 V of headroom. 
+**Why a 120 Ω Shunt:** With the ADS1256 input buffer enabled, analog input must stay between 0 V and AVDD - 2 V (3 V at AVDD = 5 V) At 20mA full scale, 20 mA x 120 Ω = 2.4 V, leaving 0.6 V of headroom. 
 
 ## Result and Findings:
+Calculated filter attenuation: 63x at 1 kHz and 630x at 10 kHz.
 
-
-Next Steps: 
-Firmware:
-Hardware measurements and Testing:
-PCB:
+## Next Steps: 
+- Firmware: Read the ADS1256 over SPI and add digital filtering through Arduino Uno R3
+- Hardware measurements and Testing: Build the circuit and measure noise before and after filtering
+- PCB: Design a board once the prototype is tested
